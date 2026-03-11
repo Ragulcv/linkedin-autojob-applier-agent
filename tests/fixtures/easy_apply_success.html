@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <body>
+    <button class="jobs-apply-button" type="button" onclick="openModal()">Easy Apply</button>
+
+    <div id="success-banner" style="display:none">Your application was sent</div>
+
+    <div class="jobs-easy-apply-content" style="display:none">
+      <div class="jobs-easy-apply-form-section__grouping">
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" />
+      </div>
+
+      <div class="jobs-easy-apply-form-section__grouping">
+        <label for="experience">Years of experience</label>
+        <input id="experience" type="text" />
+      </div>
+
+      <button aria-label="Submit application" type="button" onclick="submitApplication()">
+        Submit application
+      </button>
+    </div>
+
+    <script>
+      function openModal() {
+        document.querySelector('.jobs-easy-apply-content').style.display = 'block';
+      }
+
+      function submitApplication() {
+        document.querySelector('.jobs-easy-apply-content').style.display = 'none';
+        document.getElementById('success-banner').style.display = 'block';
+      }
+    </script>
+  </body>
+</html>
